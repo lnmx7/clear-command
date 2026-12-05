@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/clear-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Moderation` `Clear` `Bot` `Code`
 
 ## 🚀 Setup
