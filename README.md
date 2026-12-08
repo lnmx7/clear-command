@@ -2,7 +2,7 @@
 
 > A ready slash command /clear that deletes 1–100 messages, with an option to delete only a chosen member's messages, bot and user permission checks, and a private reply only you can see.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/clear-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/clear-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `Moderation` `Clear` `Bot` `Code`
@@ -37,6 +37,6 @@ See [`clear.js`](clear.js).
 أمر سلاش /clear جاهز: يحذف من 1 إلى 100 رسالة، مع خيار حذف رسائل عضو محدد فقط، وفحص صلاحيات البوت والمستخدم، والرد بشكل خاص لا يراه غيرك.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/clear-command/releases)
